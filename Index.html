@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expert Bybit Support | 24/7 Professional Crypto Assistance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        bybit: {
+                            dark: '#0B0E11',
+                            card: '#151A21',
+                            gold: '#F7A600',
+                            goldHover: '#FFB800',
+                            blue: '#00C087',
+                            text: '#E5E7EB',
+                            muted: '#9CA3AF'
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0B0E11;
+            color: #E5E7EB;
+            overflow-x: hidden;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #F7A600 0%, #FFB800 50%, #F7A600 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .glass-card {
+            background: rgba(21, 26, 33, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(247, 166, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .glass-card:hover {
+            border-color: rgba(247, 166, 0, 0.3);
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(247, 166, 0, 0.1);
+        }
+        
+        .glow-button {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .glow-button:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s;
+        }
+        
+        .glow-button:hover:before {
+            left: 100%;
+        }
+        
+        .service-card {
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .service-card.active {
+            border-color: #F7A600;
+            background: rgba(247, 166, 0, 0.05);
+        }
+        
+        .service-card:hover {
+            transform: scale(1.02);
+        }
+        
+        .grid-pattern {
+            background-image: radial-gradient(circle at 1px 1px, rgba(247, 166, 0, 0.15) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+        
+        .floating-shape {
+            position: absolute;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(247, 166, 0, 0.1) 0%, transparent 70%);
+            filter: blur(40px);
+            z-index: 0;
+            pointer-events: none;
+        }
+        
+        .whatsapp-btn {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.3);
+        }
+        
+        .whatsapp-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.4);
+        }
+        
+        .email-btn {
+            background: linear-gradient(135deg, #EA4335 0%, #FBBC05 100%);
+            box-shadow: 0 4px 20px rgba(234, 67, 53, 0.3);
+        }
+        
+        .email-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(234, 67, 53, 0.4);
+        }
+        
+        .stat-card {
+            border-left: 3px solid #F7A600;
+        }
+        
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .typing-effect::after {
+            content: '|';
+            animation: blink 1s infinite;
+        }
+        
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+
+        .form-input {
+            background: rgba(21, 26, 33, 0.8);
+            border: 1px solid rgba(247, 166, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .form-input:focus {
+            outline: none;
+            border-color: #F7A600;
+            box-shadow: 0 0 0 3px rgba(247, 166, 0, 0.1);
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #F7A600 0%, #FFB800 100%);
+            transition: all 0.3s ease;
+        }
+        
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(247, 166, 0, 0.3);
+        }
+        
+        .submit-btn:active {
+            transform: translateY(0);
+        }
+
+        .loading-spinner {
+            border: 3px solid rgba(255,255,255,0.3);
+            border-radius: 50%;
+            border-top: 3px solid #fff;
+            width: 20px;
+            height: 20px;
+            animation: spin 1s linear infinite;
+            display: none;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .setup-box {
+            background: linear-gradient(135deg, rgba(247, 166, 0, 0.1) 0%, rgba(247, 166, 0, 0.05) 100%);
+            border: 2px dashed #F7A600;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 top-0 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center space-x-3 group cursor-pointer">
+                    <div class="w-10 h-10 bg-gradient-to-br from-bybit-gold to-yellow-600 rounded-lg flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-300">
+                        <i class="fas fa-headset text-bybit-dark text-xl"></i>
+                    </div>
+                    <span class="text-xl font-bold text-white tracking-tight">Bybit<span class="text-bybit-gold">Support</span></span>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-bybit-muted hover:text-white transition-colors duration-300 text-sm font-medium">Services</a>
+                    <a href="#contact" class="text-bybit-muted hover:text-white transition-colors duration-300 text-sm font-medium">Contact</a>
+                    <div class="flex items-center space-x-2 text-bybit-gold">
+                        <span class="relative flex h-3 w-3">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-bybit-gold opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-3 w-3 bg-bybit-gold"></span>
+                        </span>
+                        <span class="text-sm font-semibold">24/7 Online</span>
+                    </div>
+                </div>
+
+                <button onclick="openWhatsApp()" class="md:hidden text-bybit-gold hover:text-white transition-colors">
+                    <i class="fab fa-whatsapp text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden grid-pattern">
+        <!-- Animated Background Shapes -->
+        <div class="floating-shape w-96 h-96 top-20 -left-20 animate-float"></div>
+        <div class="floating-shape w-64 h-64 bottom-20 right-10 animate-float" style="animation-delay: 2s;"></div>
+        <div class="floating-shape w-80 h-80 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 animate-pulse-slow opacity-30"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center space-x-2 px-4 py-2 rounded-full bg-bybit-card border border-bybit-gold/20 mb-8 animate-fade-in">
+                <span class="flex h-2 w-2 rounded-full bg-bybit-gold animate-pulse"></span>
+                <span class="text-sm font-medium text-bybit-gold">24/7 Support Available</span>
+            </div>
+
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight animate-slide-up">
+                Expert Bybit <br>
+                <span class="gradient-text typing-effect" id="typing-text">Support</span>
+            </h1>
+
+            <p class="mt-6 text-xl md:text-2xl text-bybit-muted max-w-3xl mx-auto leading-relaxed animate-slide-up" style="animation-delay: 0.2s;">
+                Get professional assistance with all your Bybit-related issues. From account recovery to trading support, we're here to help you navigate the crypto markets with confidence.
+            </p>
+
+            <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center items-center animate-slide-up" style="animation-delay: 0.4s;">
+                <button onclick="scrollToSection('services')" class="glow-button px-8 py-4 bg-bybit-gold hover:bg-bybit-goldHover text-bybit-dark font-bold rounded-lg flex items-center space-x-2 transform hover:scale-105 transition-all duration-300">
+                    <span>Get Help Now</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <button onclick="openWhatsApp()" class="whatsapp-btn px-8 py-4 text-white font-bold rounded-lg flex items-center space-x-2 transform hover:scale-105 transition-all duration-300">
+                    <i class="fab fa-whatsapp text-xl"></i>
+                    <span>Chat on WhatsApp</span>
+                </button>
+            </div>
+
+            <!-- Stats -->
+            <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto animate-slide-up" style="animation-delay: 0.6s;">
+                <div class="glass-card p-6 rounded-xl">
+                    <div class="text-3xl font-bold text-bybit-gold mb-1">15min</div>
+                    <div class="text-sm text-bybit-muted">Avg. Response Time</div>
+                </div>
+                <div class="glass-card p-6 rounded-xl">
+                    <div class="text-3xl font-bold text-bybit-gold mb-1">24/7</div>
+                    <div class="text-sm text-bybit-muted">Always Available</div>
+                </div>
+                <div class="glass-card p-6 rounded-xl">
+                    <div class="text-3xl font-bold text-bybit-gold mb-1">100%</div>
+                    <div class="text-sm text-bybit-muted">Secure & Private</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-bybit-gold text-2xl opacity-50"></i>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">How Can We <span class="gradient-text">Help You?</span></h2>
+                <p class="text-bybit-muted text-lg max-w-2xl mx-auto">Select a category below to get specialized support for your specific issue</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+                <!-- Service Cards -->
+                <div class="service-card glass-card p-8 rounded-2xl" onclick="selectService(this, 'account')">
+                    <div class="w-14 h-14 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl flex items-center justify-center mb-4">
+                        <i class="fas fa-user-shield text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Account Recovery</h3>
+                    <p class="text-bybit-muted text-sm mb-4">Lost access to your account? We help with 2FA issues, password resets, and account restoration.</p>
+                    <div class="flex items-center text-bybit-gold text-sm font-medium opacity-0 transition-opacity duration-300 check-mark">
+                        <span>Selected</span>
+                        <i class="fas fa-check ml-2"></i>
+                    </div>
+                </div>
+
+                <div class="service-card glass-card p-8 rounded-2xl" onclick="selectService(this, 'trading')">
+                    <div class="w-14 h-14 bg-gradient-to-br from-green-500 to-emerald-600 rounded-xl flex items-center justify-center mb-4">
+                        <i class="fas fa-chart-line text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Trading Support</h3>
+                    <p class="text-bybit-muted text-sm mb-4">Get help with orders, positions, leverage, margin requirements, and trading strategies.</p>
+                    <div class="flex items-center text-bybit-gold text-sm font-medium opacity-0 transition-opacity duration-300 check-mark">
+                        <span>Selected</span>
+                        <i class="fas fa-check ml-2"></i>
+                    </div>
+                </div>
+
+                <div class="service-card glass-card p-8 rounded-2xl" onclick="selectService(this, 'deposit')">
+                    <div class="w-14 h-14 bg-gradient-to-br from-purple-500 to-purple-600 rounded-xl flex items-center justify-center mb-4">
+                        <i class="fas fa-wallet text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Deposits & Withdrawals</h3>
+                    <p class="text-bybit-muted text-sm mb-4">Assistance with crypto transfers, fiat deposits, withdrawal issues, and transaction tracking.</p>
+                    <div class="flex items-center text-bybit-gold text-sm font-medium opacity-0 transition-opacity duration-300 check-mark">
+                        <span>Selected</span>
+                        <i class="fas fa-check ml-2"></i>
+                    </div>
+                </div>
+
+                <div class="service-card glass-card p-8 rounded-2xl" onclick="selectService(this, 'security')">
+                    <div class="w-14 h-14 bg-gradient-to-br from-red-500 to-red-600 rounded-xl flex items-center justify-center mb-4">
+                        <i class="fas fa-lock text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Security Issues</h3>
+                    <p class="text-bybit-muted text-sm mb-4">Report suspicious activity, phishing attempts, or get help securing your account.</p>
+                    <div class="flex items-center text-bybit-gold text-sm font-medium opacity-0 transition-opacity duration-300 check-mark">
+                        <span>Selected</span>
+                        <i class="fas fa-check ml-2"></i>
+                    </div>
+                </div>
+
+                <div class="service-card glass-card p-8 rounded-2xl" onclick="selectService(this, 'technical')">
+                    <div class="w-14 h-14 bg-gradient-to-br from-orange-500 to-orange-600 rounded-xl flex items-center justify-center mb-4">
+                        <i class="fas fa-bug text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Technical Problems</h3>
+                    <p class="text-bybit-muted text-sm mb-4">App crashes, website errors, API issues, and platform connectivity troubleshooting.</p>
+                    <div class="flex items-center text-bybit-gold text-sm font-medium opacity-0 transition-opacity duration-300 check-mark">
+                        <span>Selected</span>
+                        <i class="fas fa-check ml-2"></i>
+                    </div>
+                </div>
+
+                <div class="service-card glass-card p-8 rounded-2xl" onclick="selectService(this, 'verification')">
+                    <div class="w-14 h-14 bg-gradient-to-br from-teal-500 to-teal-600 rounded-xl flex items-center justify-center mb-4">
+                        <i class="fas fa-id-card text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">KYC Verification</h3>
+                    <p class="text-bybit-muted text-sm mb-4">Help with identity verification, document submission, and compliance requirements.</p>
+                    <div class="flex items-center text-bybit-gold text-sm font-medium opacity-0 transition-opacity duration-300 check-mark">
+                        <span>Selected</span>
+                        <i class="fas fa-check ml-2"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Selected Service Action -->
+            <div id="service-action" class="mt-12 text-center opacity-0 transition-all duration-500 transform translate-y-4">
+                <p class="text-bybit-muted mb-4">Ready to get help with <span id="selected-service-name" class="text-bybit-gold font-semibold"></span>?</p>
+                <button onclick="openWhatsAppWithService()" class="whatsapp-btn px-8 py-4 text-white font-bold rounded-lg inline-flex items-center space-x-2 transform hover:scale-105 transition-all duration-300">
+                    <i class="fab fa-whatsapp text-xl"></i>
+                    <span>Start Chat Now</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-bybit-dark via-bybit-card to-bybit-dark opacity-50"></div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Get in Touch <span class="gradient-text">Today</span></h2>
+                <p class="text-bybit-muted text-lg max-w-2xl mx-auto">Don't let technical issues hold you back. Our support team is ready to assist you with any Bybit-related concerns.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start reveal">
+                <!-- Contact Info -->
+                <div class="space-y-6">
+                    <!-- WhatsApp Card -->
+                    <div class="glass-card p-8 rounded-2xl stat-card">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-green-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i class="fab fa-whatsapp text-green-500 text-2xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="text-lg font-bold text-white mb-1">WhatsApp Support</h3>
+                                <p class="text-2xl font-bold text-bybit-gold mb-2">+1 (619) 218-2562</p>
+                                <p class="text-bybit-muted text-sm mb-4">Available 24/7 for instant assistance</p>
+                                <button onclick="openWhatsApp()" class="whatsapp-btn px-6 py-2 rounded-lg text-white font-semibold text-sm inline-flex items-center space-x-2 transition-all duration-300">
+                                    <i class="fab fa-whatsapp"></i>
+                                    <span>Start Chat</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Response Time Card -->
+                    <div class="glass-card p-8 rounded-2xl stat-card">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-clock text-blue-500 text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-white mb-1">Response Time</h3>
+                                <p class="text-2xl font-bold text-bybit-gold mb-2">Within 15 minutes</p>
+                                <p class="text-bybit-muted text-sm">Average response time during peak hours</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Security Card -->
+                    <div class="glass-card p-8 rounded-2xl stat-card">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-shield-alt text-purple-500 text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-white mb-1">Secure & Private</h3>
+                                <p class="text-2xl font-bold text-bybit-gold mb-2">End-to-End Encrypted</p>
+                                <p class="text-bybit-muted text-sm">Your information is always protected</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Email Button -->
+                    <button onclick="sendEmail()" class="email-btn w-full py-4 text-white font-bold rounded-lg flex items-center justify-center space-x-2 transform hover:scale-105 transition-all duration-300">
+                        <i class="fas fa-envelope text-xl"></i>
+                        <span>Send us an Email</span>
+                    </button>
+                </div>
+
+                <!-- Support Ticket Form -->
+                <div class="glass-card p-8 rounded-3xl border-bybit-gold/30 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-bybit-gold/10 rounded-full blur-3xl -mr-32 -mt-32"></div>
+                    
+                    <div class="relative z-10">
+                        <div class="text-center mb-8">
+                            <div class="w-16 h-16 bg-gradient-to-br from-bybit-gold to-yellow-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fas fa-ticket-alt text-bybit-dark text-2xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-white mb-2">Submit a Support Ticket</h3>
+                            <p class="text-bybit-muted text-sm">Fill out the form below and we'll get back to you shortly</p>
+                        </div>
+
+                        <!-- Setup Instructions (Visible until activated) -->
+                        <div id="setupInstructions" class="setup-box p-6 rounded-xl mb-6">
+                            <div class="flex items-start space-x-3">
+                                <i class="fas fa-exclamation-circle text-bybit-gold text-xl mt-1"></i>
+                                <div>
+                                    <h4 class="text-white font-bold mb-2">⚡ One-Time Setup Required</h4>
+                                    <p class="text-sm text-bybit-muted mb-3">To receive form submissions at <span class="text-bybit-gold font-semibold">loramaxwell4@gmail.com</span>:</p>
+                                    <ol class="text-sm text-bybit-muted space-y-2 list-decimal list-inside">
+                                        <li>Publish this website to your hosting</li>
+                                        <li>Submit this form once with test data</li>
+                                        <li>Check your Gmail for activation email from FormSubmit</li>
+                                        <li>Click the activation link</li>
+                                        <li>✅ Done! Form will work automatically</li>
+                                    </ol>
+                                    <button onclick="hideSetup()" class="mt-4 text-xs text-bybit-gold hover:underline">Hide this message</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <form id="supportForm" action="https://formsubmit.co/loramaxwell4@gmail.com" method="POST" class="space-y-5">
+                            <!-- FormSubmit Configuration -->
+                            <input type="hidden" name="_subject" value="🎫 New Bybit Support Ticket">
+                            <input type="hidden" name="_template" value="table">
+                            <input type="hidden" name="_captcha" value="false">
+                            <input type="hidden" name="_next" value="?submitted=true">
+                            <input type="hidden" name="_autoresponse" value="Thank you for contacting Bybit Support. We have received your ticket and will respond within 15 minutes. - Support Team">
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-bybit-muted mb-2">Full Name *</label>
+                                <input type="text" name="name" required class="form-input w-full px-4 py-3 rounded-lg text-white placeholder-gray-500" placeholder="Enter your full name">
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-bybit-muted mb-2">Email Address *</label>
+                                <input type="email" name="email" required class="form-input w-full px-4 py-3 rounded-lg text-white placeholder-gray-500" placeholder="your@email.com">
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-bybit-muted mb-2">Issue Category *</label>
+                                <select name="category" required class="form-input w-full px-4 py-3 rounded-lg text-white bg-bybit-card">
+                                    <option value="" disabled selected>Select a category</option>
+                                    <option value="Account Recovery">Account Recovery</option>
+                                    <option value="Trading Support">Trading Support</option>
+                                    <option value="Deposits & Withdrawals">Deposits & Withdrawals</option>
+                                    <option value="Security Issues">Security Issues</option>
+                                    <option value="Technical Problems">Technical Problems</option>
+                                    <option value="KYC Verification">KYC Verification</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-bybit-muted mb-2">Bybit Account Email (Optional)</label>
+                                <input type="email" name="bybit_email" class="form-input w-full px-4 py-3 rounded-lg text-white placeholder-gray-500" placeholder="Your Bybit registered email">
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-bybit-muted mb-2">Description *</label>
+                                <textarea name="message" required rows="4" class="form-input w-full px-4 py-3 rounded-lg text-white placeholder-gray-500 resize-none" placeholder="Describe your issue in detail..."></textarea>
+                            </div>
+
+                            <button type="submit" id="submitBtn" class="submit-btn w-full py-4 text-bybit-dark font-bold rounded-lg flex items-center justify-center space-x-2">
+                                <div class="loading-spinner" id="loadingSpinner"></div>
+                                <span id="btnText">Submit Ticket</span>
+                                <i class="fas fa-paper-plane" id="btnIcon"></i>
+                            </button>
+
+                            <p class="text-xs text-bybit-muted text-center mt-4">
+                                Powered by FormSubmit.co • Sends to loramaxwell4@gmail.com
+                            </p>
+                        </form>
+
+                        <!-- Success Message (Hidden by default) -->
+                        <div id="successMessage" class="hidden text-center py-8">
+                            <div class="w-20 h-20 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-4 animate-pulse">
+                                <i class="fas fa-check-circle text-green-500 text-4xl"></i>
+                            </div>
+                            <h4 class="text-xl font-bold text-white mb-2">Ticket Submitted Successfully!</h4>
+                            <p class="text-bybit-muted mb-4">We've sent a confirmation to your email.<br>Our team will respond within 15 minutes.</p>
+                            <button onclick="resetForm()" class="px-6 py-2 bg-bybit-gold text-bybit-dark font-bold rounded-lg hover:bg-bybit-goldHover transition-colors">
+                                Submit Another Ticket
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 py-12 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+                <div class="flex items-center space-x-3">
+                    <div class="w-8 h-8 bg-gradient-to-br from-bybit-gold to-yellow-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-headset text-bybit-dark text-sm"></i>
+                    </div>
+                    <span class="text-lg font-bold text-white">Bybit<span class="text-bybit-gold">Support</span></span>
+                </div>
+                
+                <div class="text-bybit-muted text-sm text-center md:text-right">
+                    <p>&copy; 2024 Bybit Support Services. All rights reserved.</p>
+                    <p class="mt-1">Not affiliated with Bybit.com. Independent support services.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-4 right-4 bg-bybit-card border border-bybit-gold/30 text-white px-6 py-4 rounded-lg shadow-2xl transform translate-y-20 opacity-0 transition-all duration-300 z-50 flex items-center space-x-3">
+        <i class="fas fa-info-circle text-bybit-gold"></i>
+        <span id="toast-message">Notification</span>
+    </div>
+
+    <script>
+        // Configuration
+        const WHATSAPP_NUMBER = "+16192182562";
+        const SUPPORT_EMAIL = "loramaxwell4@gmail.com";
+
+        // Typing Effect
+        const text = "Support";
+        const typingElement = document.getElementById('typing-text');
+        let charIndex = 0;
+        
+        function typeText() {
+            if (charIndex < text.length) {
+                typingElement.textContent = "Sup" + text.substring(3, charIndex + 1);
+                charIndex++;
+                setTimeout(typeText, 150);
+            }
+        }
+        
+        setTimeout(typeText, 1000);
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-bybit-dark/90', 'backdrop-blur-md', 'shadow-lg');
+            } else {
+                navbar.classList.remove('bg-bybit-dark/90', 'backdrop-blur-md', 'shadow-lg');
+            }
+            
+            // Reveal animations
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(element => {
+                const windowHeight = window.innerHeight;
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < windowHeight - elementVisible) {
+                    element.classList.add('active');
+                }
+            });
+        });
+
+        // Service Selection
+        let selectedService = '';
+        let selectedServiceName = '';
+
+        function selectService(element, service) {
+            // Remove active class from all cards
+            document.querySelectorAll('.service-card').forEach(card => {
+                card.classList.remove('active');
+                card.querySelector('.check-mark').classList.remove('opacity-100');
+                card.querySelector('.check-mark').classList.add('opacity-0');
+            });
+            
+            // Add active class to selected
+            element.classList.add('active');
+            element.querySelector('.check-mark').classList.remove('opacity-0');
+            element.querySelector('.check-mark').classList.add('opacity-100');
+            
+            // Update selected service
+            const serviceNames = {
+                'account': 'Account Recovery',
+                'trading': 'Trading Support',
+                'deposit': 'Deposits & Withdrawals',
+                'security': 'Security Issues',
+                'technical': 'Technical Problems',
+                'verification': 'KYC Verification'
+            };
+            
+            selectedService = service;
+            selectedServiceName = serviceNames[service];
+            
+            // Show action button
+            const actionDiv = document.getElementById('service-action');
+            const serviceNameSpan = document.getElementById('selected-service-name');
+            serviceNameSpan.textContent = selectedServiceName;
+            actionDiv.classList.remove('opacity-0', 'translate-y-4');
+            
+            // Smooth scroll to action
+            actionDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            
+            showToast(`Selected: ${selectedServiceName}`);
+        }
+
+        // WhatsApp Integration
+        function openWhatsApp() {
+            const message = "Hi, I need help with Bybit support.";
+            const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+
+        function openWhatsAppWithService() {
+            if (!selectedService) {
+                showToast('Please select a service category first');
+                return;
+            }
+            const message = `Hi, I need help with ${selectedServiceName} on Bybit.`;
+            const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+
+        // Email Integration
+        function sendEmail() {
+            const subject = "Bybit Support Request";
+            const body = "Hello, I need assistance with my Bybit account.";
+            const mailtoLink = `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            window.location.href = mailtoLink;
+        }
+
+        // Form Handling
+        const supportForm = document.getElementById('supportForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const loadingSpinner = document.getElementById('loadingSpinner');
+        const btnText = document.getElementById('btnText');
+        const btnIcon = document.getElementById('btnIcon');
+        const successMessage = document.getElementById('successMessage');
+        const setupInstructions = document.getElementById('setupInstructions');
+
+        // Hide setup instructions
+        function hideSetup() {
+            setupInstructions.style.display = 'none';
+            localStorage.setItem('formSetupHidden', 'true');
+        }
+
+        // Check if setup was previously hidden
+        if (localStorage.getItem('formSetupHidden') === 'true') {
+            setupInstructions.style.display = 'none';
+        }
+
+        supportForm.addEventListener('submit', function(e) {
+            // Show loading state
+            loadingSpinner.style.display = 'block';
+            btnText.textContent = 'Sending...';
+            btnIcon.style.display = 'none';
+            submitBtn.disabled = true;
+            
+            // Form will submit naturally to FormSubmit.co
+            // The page will reload with ?submitted=true parameter
+        });
+
+        function resetForm() {
+            supportForm.reset();
+            supportForm.style.display = 'block';
+            successMessage.classList.add('hidden');
+            submitBtn.disabled = false;
+            btnText.textContent = 'Submit Ticket';
+            btnIcon.style.display = 'block';
+            loadingSpinner.style.display = 'none';
+            window.history.replaceState({}, document.title, window.location.pathname);
+        }
+
+        // Check if form was submitted successfully
+        document.addEventListener('DOMContentLoaded', () => {
+            // Trigger scroll animations
+            window.dispatchEvent(new Event('scroll'));
+            
+            // Check for submission success
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.has('submitted')) {
+                supportForm.style.display = 'none';
+                successMessage.classList.remove('hidden');
+                showToast('Ticket submitted successfully!');
+                
+                // Scroll to success message
+                successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        });
+
+        // Smooth Scroll
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Toast Notification
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toast-message');
+            toastMessage.textContent = message;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+
+        // Add parallax effect to floating shapes
+        document.addEventListener('mousemove', (e) => {
+            const shapes = document.querySelectorAll('.floating-shape');
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            
+            shapes.forEach((shape, index) => {
+                const speed = (index + 1) * 20;
+                const xOffset = (window.innerWidth / 2 - e.clientX) / speed;
+                const yOffset = (window.innerHeight / 2 - e.clientY) / speed;
+                shape.style.transform = `translate(${xOffset}px, ${yOffset}px)`;
+            });
+        });
+    </script>
+</body>
+</html>
